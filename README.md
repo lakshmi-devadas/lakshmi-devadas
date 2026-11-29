@@ -26,7 +26,7 @@
 | Project | What it does | Status |
 |---|---|---|
 | [grid-loadflow-lab](https://github.com/lakshmi-devadas/grid-loadflow-lab) | Load flow + contingency (N-1) studies on IEEE test systems with pandapower | 🟢 Live |
-| relay-coordination-calc | IEC 60255 IDMT curves, TCC plots, automatic CTI checks | ⚪ Planned |
+| [relay-coordination-calc](https://github.com/lakshmi-devadas/relay-coordination-calc) | IEC 60255 IDMT curves, TCC plots, automatic CTI checks — [live app](https://relay-coordination.streamlit.app) | 🟢 Live |
 | scl-parser | Reads IEC 61850 .scd/.icd files → IED, LN and GOOSE inventory in Excel | ⚪ Planned |
 | modbus-sim-logger | Simulated energy meter + Python poller that logs to CSV | ⚪ Planned |
 
