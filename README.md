@@ -41,6 +41,7 @@
 
 ### 📓 Learning log (latest 5)
 <!-- LOG:START -->
+- **2026-12-04** — Deployed relay-coordination-calc on Streamlit
 - **2026-11-03** — Git, GitHub Actions and a broken push
 - **2026-11-01** — Set up GitHub profile and portfolio
 
